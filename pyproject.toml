@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ng-phone"
+version = "0.1.0"
+description = "Validate, format and identify Nigerian phone numbers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Martins Oyedele" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/oyedelemartins480-lab/ng-phone"
+
+[project.scripts]
+ng-phone = "ng_phone.cli:main"
+
+[tool.setuptools]
+packages = ["ng_phone"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
