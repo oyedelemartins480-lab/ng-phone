@@ -50,3 +50,7 @@ def test_cli_exit_code(capsys):
     assert main(["08031234567"]) == 0
     assert main(["08031234567", "123"]) == 1
     assert "bad  123" in capsys.readouterr().out
+
+
+def test_find_all_reads_dotted_numbers():
+    assert [n.local for n in find_all("Call 0803.123.4567 today.")] == ["08031234567"]

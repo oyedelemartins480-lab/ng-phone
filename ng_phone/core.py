@@ -8,7 +8,7 @@ from .prefixes import PREFIXES
 
 _SEPARATORS = re.compile(r"[\s().\-]+")
 _NATIONAL = re.compile(r"(?:70|80|81|90|91)\d{8}")
-_CANDIDATE = re.compile(r"(?<![\d+])(?:\+?234[\s-]?\(?0?\)?|0)[789][01](?:[\s-]?\d){8}(?!\d)")
+_CANDIDATE = re.compile(r"(?<![\d+])(?:\+?234[\s.-]?\(?0?\)?|0)[789][01](?:[\s.-]?\d){8}(?!\d)")
 
 
 class InvalidNumber(ValueError):
